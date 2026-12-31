@@ -1,3 +1,4 @@
 payload:
   - DOMAIN-SUFFIX,ai-gateway.vercel.sh
+  - DOMAIN-SUFFIX,api.prod.adaptionlabs.ai
   
